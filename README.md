@@ -6,6 +6,5 @@ I focus on building **practical projects** that demonstrate real-world skills an
 
 ## Skills
 - **Frontend:** HTML, CSS, JavaScript, React  
-- **Backend / Scripting:** Python, Bash  
-- **Programming:** C, Java
-- **Other:** Linux, Cybersecurity fundamentals  
+- **Backend / Scripting:** Python, C, Java,  
+- **Other:** Bash, Cybersecurity fundamentals  
