@@ -1,4 +1,4 @@
-**16 years old | Living in Albania**  
+**17 years old | Living in Albania**  
 **School:** HTL Shkodra Peter Mahringer  
 
 I’m a self-taught developer with experience in **HTML, CSS, JavaScript, React, Python, C, Bash**, and **Linux**.
