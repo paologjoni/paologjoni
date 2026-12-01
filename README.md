@@ -5,6 +5,6 @@ I’m a self-taught developer with experience in **HTML, CSS, JavaScript, React,
 I focus on building **practical projects** that demonstrate real-world skills and problem-solving abilities.  
 
 ## Skills
-- **Frontend:** HTML, CSS, JavaScript, React  
-- **Backend / Scripting:** Python, C, Java,  
+- **Frontend:** HTML, CSS, JavaScript, React, SvelteKit
+- **Backend / Scripting:** Python, C, Java
 - **Other:** Bash, Cybersecurity fundamentals  
